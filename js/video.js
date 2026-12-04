@@ -56,10 +56,12 @@ document.querySelector("#skip").addEventListener("click", function() {
 		var newTime = video.currentTime + 60;
 
 		if (newTime >= video.duration) {
-			newTime = 0;
+			video.pause();
+			video.currentTime = 0;
+		} else {
+			video.currentTime = newTime;
 		}
 
-		video.currentTime = newTime;
 		console.log(video.currentTime);
 	}
 });
