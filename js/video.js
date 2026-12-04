@@ -53,15 +53,13 @@ document.querySelector("#faster").addEventListener("click", function() {
 
 document.querySelector("#skip").addEventListener("click", function() {
 	if (video.duration > 0) {
-		var newTime = video.currentTime + 60;
+		var newTime = video.currentTime + 10;
 
-		if (newTime >= video.duration) {
-			video.currentTime = 0;
-			video.play();
-		} else {
-			video.currentTime = newTime;
+		if (newTime > video.duration) {
+			newTime = 0;
 		}
 
+		video.currentTime = newTime;
 		console.log(video.currentTime);
 	}
 });
