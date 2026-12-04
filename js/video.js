@@ -56,8 +56,8 @@ document.querySelector("#skip").addEventListener("click", function() {
 		var newTime = video.currentTime + 60;
 
 		if (newTime >= video.duration) {
-			video.pause();
 			video.currentTime = 0;
+			video.play();
 		} else {
 			video.currentTime = newTime;
 		}
