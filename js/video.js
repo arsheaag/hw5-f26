@@ -5,6 +5,7 @@ window.addEventListener("load", function() {
 
 	video = document.querySelector("#player1");
 	video.autoplay = false;
+	video.loop = false;
 	video.pause();
 
 	slider.value = video.volume * 100;
