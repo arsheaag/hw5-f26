@@ -8,7 +8,7 @@ window.addEventListener("load", function() {
 	video.pause();
 
 	slider.value = video.volume * 100;
-	volumeDisplay.textContent = slider.value + "%";
+	//volumeDisplay.textContent = slider.value + "%";
 });
 
 // document.querySelector("#play").addEventListener("click", function() {
@@ -22,6 +22,7 @@ var volumeDisplay = document.querySelector("#volume");
 document.querySelector("#play").addEventListener("click", function() {
 	console.log("Play Video");
 	video.play();
+	volumeDisplay.textContent = slider.value + "%";
 });
 
 document.querySelector("#pause").addEventListener("click", function() {
